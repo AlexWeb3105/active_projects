@@ -86,6 +86,14 @@
 	line-height: normal;
 	/* 23px, viewport: 390px -> 32px, viewport: 1080px */
 	margin-top: clamp(23px, 17.91px + 1.30vw, 32px);
+	transition: background 1s;
+}
+
+@media (any-hover: hover) {
+.hero__btn:hover{
+	background: #00000080;
+	transition: background 1s;
+}
 }
 
 .hero__stats {
