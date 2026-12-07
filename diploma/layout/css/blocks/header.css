@@ -2,7 +2,7 @@
 	height: 96px;
 	background: var(--bg-color);
 	padding-block: 24px;
-		
+
 }
 
 .header__container {
@@ -30,6 +30,7 @@
 	/* min14px-max40px 1150 - 1920 */
 	gap: clamp(14px, -0.94px + 1.30vw, 24px);
 	white-space: nowrap;
+	margin-bottom: 2px;
 }
 
 
@@ -42,6 +43,15 @@
 /* Выпадающий список */
 .menu__item {
 	position: relative;
+	
+}
+
+@media (any-hover: hover) {
+	.menu__item:hover {
+		box-shadow: 0px 2px 0px black;
+		transition: box-shadow 1s
+	}
+
 }
 
 .menu__link {
