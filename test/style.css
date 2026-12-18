@@ -1,0 +1,147 @@
+/* ===== Секция «Новые поступления» ===== */
+.new-arrivals {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+/* Кнопка «В начало» — в правом верхнем углу сетки */
+.controls {
+  margin-bottom: 15px;
+  text-align: right;
+}
+
+.reset-btn {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.reset-btn:hover {
+  background: #f0f0f0;
+}
+
+/* ===== Сетка карточек ===== */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ===== Карточка товара ===== */
+.product-card {
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1.2;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card__title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ===== Рейтинг ===== */
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rating-stars {
+  color: #f5a623; /* цвет звёздочек */
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.rating-value {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ===== Цена ===== */
+.product-card__price {
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: auto; /* прижимает цену к низу карточки */
+}
+
+.product-card__price s {
+  color: #999;
+  font-weight: 400;
+  margin-right: 6px;
+}
+
+.price--sale {
+  color: #e02020;
+}
+
+.discount {
+  color: #e02020;
+  font-size: 12px;
+  background: #fdeaea;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+
+/* ===== Скрытые карточки ===== */
+.product-card.is-hidden {
+  display: none;
+}
+
+/* ===== Кнопка «Показать ещё» ===== */
+.show-more-btn {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 40px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s;
+}
+
+.show-more-btn:hover {
+  background: #f0f0f0;
+}
+
+/* ===== Адаптив ===== */
+@media (max-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+}
