@@ -24,7 +24,19 @@
 	height: 100%;
 }
 
+.section-title {
+	color: #000;
+	text-align: center;
+	font-family: var(--integral-900);
+	font-size: 48px;
+	font-style: normal;
+	font-weight: 900;
+	line-height: normal;
+}
+
 /* !убрать потом */
-.top-bar, .header, .hero{
+.top-bar,
+.header,
+.hero {
 	display: none;
 }

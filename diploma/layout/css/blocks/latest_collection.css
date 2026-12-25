@@ -1,14 +1,32 @@
-.container {}
+.latest-collection {
+	margin-block: 72px 64px;
 
-.latest-collection__title {}
+}
 
-.wrapper {}
+.latest-collection__container {
+	padding-bottom: 64px;
+	border-bottom: solid 1px #0000001a;
+}
+
+.latest-collection__title {
+	margin-bottom: 55px;
+}
+
+.wrapper {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 20px;
+}
 
 .product-card {}
 
 .product-card__img-wrapper {}
 
-.product-card__img {}
+.product-card__img {
+	max-height: 298px;
+	width: 100%;
+	/*min(100%, 296px);*/
+}
 
 .product-card__info {}
 
