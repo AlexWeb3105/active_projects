@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport"
+					content="width=device-width, initial-scale=1.0">
+					<link rel="stylesheet" href="./style.css">
+		<title>Test</title>
+	</head>
+
+	<body>
+		<section class="new-arrivals">
+  <h2 class="section-title">Новые поступления</h2>
+
+  <div class="controls">
+    <button class="reset-btn" id="resetBtn">В начало</button>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+
+    <!-- 1 -->
+    <div class="product-card">
+      <img src="images/tshirt-tape.jpg" alt="Футболка с лентой">
+      <h3 class="product-card__title">Футболка с лентой</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-value">4.5/5</span>
+      </div>
+      <div class="product-card__price">5000 ₽</div>
+    </div>
+
+    <!-- 2 -->
+    <div class="product-card product-card--sale">
+      <img src="images/jeans.jpg" alt="Узкие джинсы">
+      <h3 class="product-card__title">Узкие джинсы</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★☆</span>
+        <span class="rating-value">3.6/5</span>
+      </div>
+      <div class="product-card__price">
+        <s>6000 ₽</s> <span class="price--sale">5000 ₽</span> <span class="discount">-20%</span>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card">
+      <img src="images/shirt-check.jpg" alt="Клетчатая рубашка">
+      <h3 class="product-card__title">Клетчатая рубашка</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-value">4.5/5</span>
+      </div>
+      <div class="product-card__price">7000 ₽</div>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card product-card--sale">
+      <img src="images/tshirt-stripes.jpg" alt="Футболка с полосами">
+      <h3 class="product-card__title">Футболка с полосами</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-value">4.5/5</span>
+      </div>
+      <div class="product-card__price">
+        <s>8000 ₽</s> <span class="price--sale">6000 ₽</span> <span class="discount">-30%</span>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="product-card">
+      <img src="images/bomber.jpg" alt="Куртка-бомбер">
+      <h3 class="product-card__title">Куртка-бомбер</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-value">4.8/5</span>
+      </div>
+      <div class="product-card__price">12000 ₽</div>
+    </div>
+
+    <!-- 6 -->
+    <div class="product-card product-card--sale">
+      <img src="images/hoodie.jpg" alt="Худи оверсайз">
+      <h3 class="product-card__title">Худи оверсайз</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★☆</span>
+        <span class="rating-value">4.2/5</span>
+      </div>
+      <div class="product-card__price">
+        <s>9000 ₽</s> <span class="price--sale">6500 ₽</span> <span class="discount">-25%</span>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="product-card">
+      <img src="images/jeans-straight.jpg" alt="Прямые джинсы">
+      <h3 class="product-card__title">Прямые джинсы</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★☆</span>
+        <span class="rating-value">4.0/5</span>
+      </div>
+      <div class="product-card__price">5500 ₽</div>
+    </div>
+
+    <!-- 8 -->
+    <div class="product-card">
+      <img src="images/polo.jpg" alt="Поло">
+      <h3 class="product-card__title">Поло</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★☆</span>
+        <span class="rating-value">4.4/5</span>
+      </div>
+      <div class="product-card__price">3500 ₽</div>
+    </div>
+
+    <!-- 9 -->
+    <div class="product-card">
+      <img src="images/cargo.jpg" alt="Карго-брюки">
+      <h3 class="product-card__title">Карго-брюки</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-value">4.6/5</span>
+      </div>
+      <div class="product-card__price">7500 ₽</div>
+    </div>
+
+    <!-- 10 -->
+    <div class="product-card product-card--sale">
+      <img src="images/denim-jacket.jpg" alt="Джинсовая куртка">
+      <h3 class="product-card__title">Джинсовая куртка</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★★</span>
+        <span class="rating-value">4.7/5</span>
+      </div>
+      <div class="product-card__price">
+        <s>11000 ₽</s> <span class="price--sale">8500 ₽</span> <span class="discount">-22%</span>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="product-card">
+      <img src="images/sweater.jpg" alt="Свитер">
+      <h3 class="product-card__title">Свитер</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★☆</span>
+        <span class="rating-value">4.3/5</span>
+      </div>
+      <div class="product-card__price">5200 ₽</div>
+    </div>
+
+    <!-- 12 -->
+    <div class="product-card">
+      <img src="images/cap.jpg" alt="Кепка">
+      <h3 class="product-card__title">Кепка</h3>
+      <div class="product-rating">
+        <span class="rating-stars">★★★★☆</span>
+        <span class="rating-value">4.1/5</span>
+      </div>
+      <div class="product-card__price">1800 ₽</div>
+    </div>
+
+  </div>
+
+  <button class="show-more-btn" id="showMoreBtn">Показать ещё</button>
+</section>
+
+
+	</body>
+<script src="./index.js"></script>
+</html>

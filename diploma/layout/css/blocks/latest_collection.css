@@ -1,0 +1,8 @@
+.product-card__offer-block {
+	display: none;
+}
+
+.product-card__price-stock .product-card__offer-block {
+	display: block;
+	
+}

@@ -23,3 +23,8 @@
 	line-height: 30px;
 	height: 100%;
 }
+
+/* !убрать потом */
+.top-bar, .header, .hero{
+	display: none;
+}
